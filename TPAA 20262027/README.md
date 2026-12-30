@@ -10,4 +10,3 @@ Repositório com os modelos numéricos, scripts de dimensionamento e análises c
 ## Notas de Estado (Versão de Trabalho)
 
 * Os parâmetros geométricos finais do injetor, a fração mássica definitiva do *film cooling*, o impacto exato no $I_{sp}$ e a razão de velocidades permanecem marcados como **TBC (*To Be Confirmed*)**, sendo tratados através de análise de sensibilidade dentro dos intervalos da literatura.
-* Os scripts em `estudos_complementares/` servem de suporte e referência cruzada, devendo ser interpretados de acordo com as premissas descritas no respetivo `README.md`.

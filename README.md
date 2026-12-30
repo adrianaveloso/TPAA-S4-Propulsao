@@ -11,10 +11,12 @@ Repositório com os modelos numéricos, scripts de dimensionamento e análises c
 * **[João Marques]** — *[107932]*
 * **[Nuno Cardoso]** — *[107144]*
 
+
 ## Estrutura do Repositório
 
-* **`codigo_S4/`** — Pacote principal de simulação e dimensionamento do sistema (motor, combustíveis, gasodinâmica, proteção térmica por *film cooling*, análise orbital, sensibilidade e otimização de Pareto). Inclui o seu próprio `README.md` com instruções detalhadas.
-* **`estudos_complementares/`** — Scripts autónomos de apoio e comparação desenvolvidos em paralelo (orçamento elétrico/energético do barramento de 28 V e modelo exploratório de transferência orbital em MATLAB).
+- `TPAA/`
+  - `codigo_S4/` — Pacote principal de simulação e dimensionamento do sistema (motor, combustíveis, gasodinâmica, proteção térmica por *film cooling*, análise orbital, sensibilidade e otimização de Pareto). Inclui o seu próprio `README.md` com instruções detalhadas.
+  - `estudos_complementares/` — Scripts autónomos de apoio e comparação desenvolvidos em paralelo (orçamento elétrico/energético do barramento de 28 V e modelo exploratório de transferência orbital em MATLAB).
 
 ## Notas de Estado (Versão de Trabalho)
 
